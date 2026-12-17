@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Trust Hardware | Kakamega</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="header">
+    <div class="container header-flex">
+      <div>
+        <h1>Build Trust</h1>
+        <p class="tagline">Quality Building Materials in Kakamega</p>
+      </div>
+      <a href="https://wa.me/254793015780" 
+        target="_blank" 
+        class="btn btn-whatsapp">
+        Chat on WhatsApp
+      </a>
+    </div>
+  </header>
+  <!-- Shop Photo & Location Section -->
+  <section class="shop-intro container">
+    <div class="shop-grid">
+      
+      <!-- Blank Shop Picture Box (Replace src="shop.jpg" with your real photo) 
+-->
+      <div class="shop-photo-box">
+        <img src="harware-image.jpg" alt="Build Trust Hardware Shop Photo" id="shopPhoto" 
+onerror="this.style.display='none'; 
+document.getElementById('photoPlaceholder').style.display='flex';" />
+        <div id="photoPlaceholder" class="photo-placeholder">
+          <span>[ Your Shop Photo Goes Here ]</span>
+          <small>Add your image file name in index.html</small>
+        </div>
+      </div>
+      <!-- Location & Quick Info -->
+      <div class="shop-details">
+        <h2>Visit Our Hardware Shop</h2>
+        <p>We supply genuine cement, mabati, steel, plumbing, and electrical 
+supplies for builders, fundis, and homeowners across Kakamega.</p>
+        
+        <ul class="info-list">
+          <li><strong>Location:</strong> Kakamega Town (Along Canon Awori 
+Street)</li>
+          <li><strong>Open Hours:</strong> Mon – Sat: 7:30 AM – 6:00 PM</li>
+          <li><strong>Phone / WhatsApp:</strong> 0793 015 780</li>
+        </ul>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Check Today's Prices</a>
+          <a href="#order-form" class="btn btn-outline">Send Order List</a>
+          <a href="tel:+254793015780" class="btn btn-outline">Call Now</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Canon+Awori+Street+Kakamega" target="_blank" class="btn btn-outline">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Product Price List Section -->
+  <main id="products" class="products-section container">
+
+    <div class="section-top">
+      <h2>Today's Building Materials & Prices</h2>
+      <p>Prices are updated regularly. Click WhatsApp to order or ask for bulk delivery rates.</p>
+    </div>
+    <p id="priceDate"><strong>Sample prices, not yet confirmed by the shop.</strong></p>
+    <!-- Search & Category Filter -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search item (e.g. Cement, Mabati, Pipe)..." />
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+      </select>
+    </div>
+    <!-- Products Grid (Filled automatically by script.js) -->
+    <div id="productGrid" class="product-grid">
+      <p class="loading-text">Loading current prices...</p>
+    </div>
+  </main>
+  <!-- Email / Formspree Order Section -->
+  <section id="order-form" class="form-section">
+    <div class="container form-container">
+      <h2>Send an Order or Request a Quote</h2>
+      <p>Need a full quotation for your project? Fill in the form below and we will reply fast.</p>
+      <!-- REPLACE THE ACTION URL BELOW WITH YOUR REAL FORMSPREE LINK -->
+      <form action="https://formspree.io/f/mbgykojb" method="POST" class="order-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. John Mwangi" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Your Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 0712 345678" required /> 
+
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email (Optional)</label>
+          <input type="email" id="email" name="email" placeholder="e.g. john@email.com" />
+
+        </div>
+        <div class="form-group">
+          <label for="items">Materials You Need</label>
+          <textarea id="items" name="items" rows="4" placeholder="Example: 20 
+            bags Simba Cement, 15 pieces 30G Mabati, delivery to Lurambi..." required></textarea>
+
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Order Request</button>
+      </form>
+    </div>
+
+  </section>
+  <!-- Simple Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Build Trust Hardware</strong> — Kakamega, Kenya</p>
+      <p>Call or WhatsApp: <a href="https://wa.me/254793015780">0793 015 780</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
