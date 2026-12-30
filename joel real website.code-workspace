@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../joel real website"
+		},
+		{
+			"path": "../resturant website"
+		},
+		{
+			"path": "../salon website"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "modified hardware app"
+	}
+}
